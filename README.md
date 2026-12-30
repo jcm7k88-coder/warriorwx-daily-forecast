@@ -1,0 +1,1 @@
+# warriorwx-daily-forecast
